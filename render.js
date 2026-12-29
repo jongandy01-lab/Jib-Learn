@@ -9,15 +9,15 @@ const cap=s=>s[0].toUpperCase()+s.slice(1),TURNS={'winter-to-spring':'Spring','s
 // Photos of each cloth: what it shows, its page, who took it, and its license if it needs one (the rest are free from Pexels or Unsplash).
 const PX='https://www.pexels.com/photo/',WM='https://commons.wikimedia.org/wiki/File:';
 const PHOTOS={
-worsted:['Navy pinstripe suit cloth with a smooth surface',PX+'elegant-blue-fabric-with-classic-striped-pattern-1550895/','The Lazy Artist Gallery'],
+worsted:['Navy pinstripe suit cloth, with its fine, tight weave showing',PX+'elegant-blue-fabric-with-classic-striped-pattern-1550895/','The Lazy Artist Gallery'],
 flannel:['Soft gray cloth with the brushed surface flannel has',PX+'macro-photography-of-fabric-6630901/','Polina Tankilevitch'],
-tweed:['A stack of tweeds in check, houndstooth, and herringbone',PX+'hands-arranging-elegant-tweed-fabric-in-tailor-shop-31759138/','Shoreline Vehicles'],
-merino:['The ribbed cuff of a cream wool sweater',PX+'elegant-cream-wool-sweater-close-up-design-38545837/','Veronika Kuracheva'],
-cashmere:['Folded cashmere knits up close',WM+'Dyed_100%25_Cashmere_Wool.jpg','Adrianrowe','CC BY-SA 4.0'],
+tweed:['Gray herringbone with loose fibers on the surface','https://unsplash.com/photos/a-close-up-of-a-piece-of-cloth-EemcLg_WS7U','Victor Volkov'],
+merino:['Gray knitted wool, with its stitches and fine fibers showing',PX+'closeup-of-knitted-yarn-7794331/','Monstera Production'],
+cashmere:['Cream cashmere knit up close',WM+'Dyed_100%25_Cashmere_Wool.jpg','Adrianrowe','CC BY-SA 4.0'],
 'oxford-poplin':['Blue Oxford cloth, with its basket weave showing',WM+'Oxford_cloth.jpg','Chris Hoare','CC BY 2.0'],
-linen:['Beige linen in soft folds',PX+'photo-of-brown-textile-4862928/','Kaboompics'],
-denim:['Faded denim resting on dark denim',PX+'close-up-shot-of-denims-10133274/','Viktorya Sergeeva'],
-leather:['Brown leather, smooth on one side and rough on the other',PX+'close-up-of-a-sheet-of-brown-leather-lying-on-a-wooden-surface-4452397/','Vlada Karpovich'],
+linen:['Beige linen, with its open weave showing',PX+'photo-of-brown-textile-4862928/','Kaboompics'],
+denim:['Blue denim, with its diagonal twill showing',PX+'close-up-shot-of-denims-10133274/','Viktorya Sergeeva'],
+leather:['Brown leather with a pebbled grain',PX+'close-up-of-brown-textured-leather-with-seam-30989203/','Olga Kovalski'],
 synthetics:['Blue Cordura, a tough synthetic weave',WM+'Blue_cordura_garment.jpg','Apapadop','CC BY-SA 3.0']};
 function cloth(k,big){return`<img class="cloth" src="${LINKS.base||''}img/${k}${big?'':'-480'}.jpg" alt="${PHOTOS[k][0]}"${big?'':' loading="lazy"'}>`}
 const credit=k=>{const[t,u,w,l]=PHOTOS[k],c=l&&l.match(/^CC (\S+) (\S+)$/);return`${t}. Photo by ${w}, ${ext(u,c?'Wikimedia Commons':u.includes('unsplash')?'Unsplash':'Pexels')}${c?`, ${ext(`https://creativecommons.org/licenses/${c[1].toLowerCase()}/${c[2]}/`,l)}, cropped`:''}.`};

@@ -1126,6 +1126,11 @@ const D={
        1
       ],
       [
+       "Martin Greenfield custom",
+       "martin-greenfield",
+       1
+      ],
+      [
        "Zegna Couture",
        "zegna",
        0
@@ -1489,6 +1494,43 @@ const D={
     ]
    ],
    "find": "Giorgio Armani store"
+  },
+  {
+   "id": "martin-greenfield",
+   "n": "Martin Greenfield Clothiers",
+   "from": "United States",
+   "site": "https://greenfieldclothiers.com",
+   "sum": "A family-run Brooklyn factory that makes under its own name and for other labels. It says every jacket has a full canvas.",
+   "L": [
+    [
+     2,
+     "Set sizes",
+     "Suits, blazers, and tuxedos sold online, often made to order. The maker describes full canvas and hand-sewn buttonholes on its Chelsea suit, which was $1,600 in December 2026.",
+     1
+    ],
+    [
+     3,
+     "Custom",
+     "Cut from a pattern drafted for you, with pockets, armholes, and collars sewn by hand. In December 2026, suits started at $1,800 and sport coats at $1,450.",
+     1
+    ]
+   ],
+   "tip": "Custom fittings are by appointment at the factory. Ask how many fittings to expect and when it will be ready before you order.",
+   "src": [
+    [
+     "Martin Greenfield Clothiers, about the workroom",
+     "https://greenfieldclothiers.com/pages/about-us"
+    ],
+    [
+     "Martin Greenfield Clothiers, the Chelsea suit",
+     "https://greenfieldclothiers.com/products/chelsea-lt-grey-2-piece-suit"
+    ],
+    [
+     "Untapped New York, on a visit to the factory",
+     "https://untappedcities.com/?p=207348"
+    ]
+   ],
+   "find": "Martin Greenfield Clothiers Brooklyn"
   },
   {
    "id": "allen-edmonds",
