@@ -10,7 +10,7 @@ const cap=s=>s[0].toUpperCase()+s.slice(1),TURNS={'winter-to-spring':'Spring','s
 const PX='https://www.pexels.com/photo/',WM='https://commons.wikimedia.org/wiki/File:';
 const PHOTOS={
 worsted:['Navy pinstripe suit cloth with a smooth surface',PX+'elegant-blue-fabric-with-classic-striped-pattern-1550895/','The Lazy Artist Gallery'],
-flannel:['Checked cloth with a brushed, fuzzy surface, beside a smooth gray one','https://unsplash.com/photos/a-close-up-of-a-gray-and-black-checkered-fabric-SIOtRQKmi10','Victor Volkov'],
+flannel:['Soft gray cloth with the brushed surface flannel has',PX+'macro-photography-of-fabric-6630901/','Polina Tankilevitch'],
 tweed:['A stack of tweeds in check, houndstooth, and herringbone',PX+'hands-arranging-elegant-tweed-fabric-in-tailor-shop-31759138/','Shoreline Vehicles'],
 merino:['The ribbed cuff of a cream wool sweater',PX+'elegant-cream-wool-sweater-close-up-design-38545837/','Veronika Kuracheva'],
 cashmere:['Folded cashmere knits up close',WM+'Dyed_100%25_Cashmere_Wool.jpg','Adrianrowe','CC BY-SA 4.0'],
