@@ -14,7 +14,7 @@ flannel:['Checked cloth with a brushed, fuzzy surface, beside a smooth gray one'
 tweed:['A stack of tweeds in check, houndstooth, and herringbone',PX+'hands-arranging-elegant-tweed-fabric-in-tailor-shop-31759138/','Shoreline Vehicles'],
 merino:['The ribbed cuff of a cream wool sweater',PX+'elegant-cream-wool-sweater-close-up-design-38545837/','Veronika Kuracheva'],
 cashmere:['Folded cashmere knits up close',WM+'Dyed_100%25_Cashmere_Wool.jpg','Adrianrowe','CC BY-SA 4.0'],
-'oxford-poplin':['A blue button-down shirt with a visible weave','https://unsplash.com/photos/gray-button-up-long-sleeve-shirt-iNvK2Xmpx8o','Benjamin R.'],
+'oxford-poplin':['Blue Oxford cloth, with its basket weave showing',WM+'Oxford_cloth.jpg','Chris Hoare','CC BY 2.0'],
 linen:['Beige linen in soft folds',PX+'photo-of-brown-textile-4862928/','Kaboompics'],
 denim:['Faded denim resting on dark denim',PX+'close-up-shot-of-denims-10133274/','Viktorya Sergeeva'],
 leather:['Brown leather, smooth on one side and rough on the other',PX+'close-up-of-a-sheet-of-brown-leather-lying-on-a-wooden-surface-4452397/','Vlada Karpovich'],
