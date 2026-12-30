@@ -1632,6 +1632,11 @@ const D={
    "n": "Japan Blue and Momotaro",
    "from": "Japan",
    "site": "https://www.momotaro-jeans.com",
+   "site1": "Momotaro’s site",
+   "site2": [
+    "https://www.japanblue-jeans.com/",
+    "Japan Blue’s site"
+   ],
    "sum": "Two denim labels from one company in Kojima, which began as a fabric mill.",
    "L": [
     [
