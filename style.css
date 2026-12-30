@@ -47,3 +47,7 @@ section{padding-block:clamp(34px,4.4vw,64px)}
 .next:last-child{margin-bottom:44px}@media(max-width:520px){.ask{flex-direction:column}.ask .btn{justify-content:center}.ask input{flex:none}}
 @media(min-width:1001px){.door form{max-width:min(520px,42vw)}}
 .hero p.say:empty{margin:0}
+
+.shot{margin:28px 0 8px;max-width:700px}.shot img{display:block;width:100%;height:auto;border-radius:4px}.shot figcaption{margin-top:10px;font-size:16px}.shot figcaption span{display:block;font-size:14px;margin-top:4px}
+.cost{list-style:none;padding:0;margin:18px 0 0}.cost li{display:flex;justify-content:space-between;align-items:baseline;gap:8px 28px;padding:14px 0;border-top:1px solid #0b1626;margin:0}.cost li span{display:block}.cost li p{margin:0;text-align:right;max-width:46%}
+@media(max-width:560px){.cost li{display:block}.cost li p{text-align:left;max-width:none;margin-top:4px}}

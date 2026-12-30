@@ -6,7 +6,7 @@ const D={
    "does": "Smooth, breathes, sheds creases, and holds a sharp line. The year-round suit cloth.",
    "tell": "It should spring back after you crush it in your fist for a few seconds.",
    "best": "Suits, jackets, and dress trousers, most of the year.",
-   "age": "The seat and elbows turn shiny first. A second pair of trousers doubles the life of a suit.",
+   "age": "The seat and elbows turn shiny first. A second pair of trousers makes a suit last longer.",
    "care": [
     [
      "After wearing",
@@ -138,7 +138,7 @@ const D={
      [
       "Held to the light",
       "Even, with no gaps",
-      "Thin patches, or you can see through it"
+      "Thin patches or gaps"
      ],
      [
       "After a light rub",
@@ -219,7 +219,7 @@ const D={
      [
       "Held to the light",
       "Dense and even",
-      "You can see your hand through it"
+      "Thin, uneven patches"
      ],
      [
       "The surface",
@@ -313,7 +313,7 @@ const D={
   },
   {
    "n": "Linen",
-   "does": "The coolest cloth in heat. It dries fast and creases freely.",
+   "does": "One of the coolest cloths in heat. It dries fast and creases freely.",
    "tell": "A heavier linen hangs better and creases in soft folds instead of sharp ones.",
    "best": "Hot days: shirts, trousers, and unlined jackets.",
    "age": "It softens with every wash. Hard creases in the same place can crack the fiber over time.",
@@ -557,7 +557,7 @@ const D={
     ],
     [
      "Chest.",
-     "A canvassed chest rolls gently at the lapel. A glued one lies flat and stiff."
+     "The lapel should roll gently toward the button, not lie pressed flat."
     ],
     [
      "Shoes.",
@@ -1068,13 +1068,13 @@ const D={
     [
      "Glued",
      "The layers are fused with adhesive. Light and cheap, but it can stiffen or bubble with age and cleaning.",
-     "Pinch the cloth below the bottom button and pull the layers apart. If you feel only two, it’s probably glued.",
+     "You can’t tell this from half canvas by hand. Check the maker’s page, or ask.",
      null
     ],
     [
      "Half canvas",
      "A woven layer is stitched through the chest and lapel, and the front below is glued. The lapel rolls and the chest takes your shape.",
-     "Do the same at the chest. A third layer that floats between the other two is canvas.",
+     "You can’t confirm this one by hand either. Look for the words “half canvas” on the maker’s page, or ask.",
      [
       [
        "Brooks Brothers 1818",
@@ -1096,7 +1096,7 @@ const D={
     [
      "Full canvas",
      "The canvas runs the whole front with no glue holding it. It drapes best, and it can be altered for years.",
-     "Feel for the floating layer below the bottom button too. Then ask, since thin canvas is hard to feel.",
+     "Pinch the cloth below the bottom button and pull the layers apart. A loose third layer means full canvas. If you can’t feel one, ask, since thin canvas is easy to miss.",
      [
       [
        "Brooks Brothers Golden Fleece",
@@ -1118,7 +1118,7 @@ const D={
     [
      "Handwork",
      "Full canvas, plus collars, armholes, and buttonholes sewn by hand where it helps the jacket move.",
-     "Look for slight unevenness in the buttonholes and lining stitches. Machines are perfectly regular.",
+     "Look for slight unevenness in the buttonholes and lining stitches. Machine stitching is usually more even.",
      [
       [
        "Ralph Lauren Purple Label",
@@ -1166,7 +1166,7 @@ const D={
     [
      "Stitched welt",
      "A strip of leather joins upper and sole, so a cobbler can replace the sole.",
-     "Look for stitching along the top edge of the sole that continues underneath.",
+     "Look for real stitching along the top edge of the sole. Some makers add a line just for looks, so ask if you’re not sure.",
      [
       [
        "Allen Edmonds",
@@ -1188,7 +1188,7 @@ const D={
     [
      "Finer make",
      "Better skins, more shaped lasts, and sole stitching hidden in a closed channel.",
-     "Turn it over. A smooth leather sole with no visible stitches has a closed channel.",
+     "You can’t tell from the sole alone, because a glued one can look just as clean. Check the maker’s page, or ask.",
      [
       [
        "Loake 1880 Export Grade",
@@ -1537,7 +1537,7 @@ const D={
    "n": "Allen Edmonds",
    "from": "United States",
    "site": "https://www.allenedmonds.com",
-   "sum": "Welted dress shoes made in Wisconsin, with a factory service that rebuilds worn pairs.",
+   "sum": "Welted dress shoes, most of them made in Wisconsin, with a factory service that rebuilds worn pairs.",
    "L": [
     [
      0,
@@ -2357,7 +2357,7 @@ const D={
    ],
    [
     "Jacket fronts",
-    "Pinch the cloth below the button and pull the layers apart. A layer floating in the middle is canvas, which moves and lasts. Glued fronts can bubble."
+    "Pinch the cloth below the button and pull the layers apart. A loose layer in the middle means full canvas, which moves and lasts. If you don’t feel one, it could be half canvas or glued, so ask."
    ],
    [
     "Knitwear edges",
@@ -2365,7 +2365,7 @@ const D={
    ],
    [
     "Buttons",
-    "Horn, shell, or corozo feel cool and vary a little. Look for a wrapped thread stem behind each one."
+    "Horn, shell, and corozo vary a little from one button to the next. Look for a wrapped thread stem behind each one."
    ],
    [
     "Soles",
@@ -2402,10 +2402,6 @@ const D={
    [
     "Pull, gently.",
     "Tug a seam. It shouldn’t open or show gaps."
-   ],
-   [
-    "Scrunch it.",
-    "Hold the cloth in your fist for a few seconds. It should recover."
    ],
    [
     "Hold it to the light.",
@@ -2598,7 +2594,111 @@ const D={
    "https://help.kirbyallison.com/en-US/full-shoe-care-guide-501650",
    "Daily upkeep to a full shine, with videos."
   ]
- ]
+ ],
+ "cost": {
+  "t": "What a good one costs",
+  "a": "Real examples, rounded, checked in December 2026 unless we say otherwise. Prices move and sales come often, so treat these as a guide.",
+  "l": [
+   [
+    "A suit",
+    "More money buys canvas in place of glue, then better cloth, then handwork.",
+    [
+     [
+      "Rowe & Taylor, by Spier & Mackay",
+      "half canvas, once called Red Label",
+      "Around $280",
+      "https://dappered.com/2023/02/in-review-spier-and-mackay-298-red-label-suits-the-best-wedding-suit-under-300/"
+     ],
+     [
+      "Spier & Mackay Core",
+      "half canvas",
+      "Around $450",
+      "https://us.spierandmackay.com/product/black-suit-9694-ns01-nt01"
+     ],
+     [
+      "Suitsupply",
+      "half canvas, with full canvas near the top of its range",
+      "Around $550 to $1,200",
+      "https://suitsupply.com/en-us/men/overview-suits"
+     ],
+     [
+      "Brooks Brothers 1818",
+      "half canvas, made in Italy",
+      "Around $1,500, and near $900 on sale",
+      "https://www.brooksbrothers.com/traditional-fit-wool-1818-suit/MK01220.html"
+     ],
+     [
+      "Martin Greenfield Chelsea",
+      "full canvas, with hand-sewn buttonholes",
+      "Around $1,600",
+      "https://greenfieldclothiers.com/products/chelsea-lt-grey-2-piece-suit"
+     ]
+    ]
+   ],
+   [
+    "A dress shirt",
+    "More money buys two-ply cotton, shell buttons, and smaller stitches.",
+    [
+     [
+      "Kamakura",
+      "two-ply cotton and shell buttons",
+      "Around $80 to $220 in 2025",
+      "https://www.gentlemansgazette.com/ranking-rtw-shirts-brands/"
+     ],
+     [
+      "Brooks Brothers American-made oxford",
+      "single-needle seams and shell buttons",
+      "Around $200",
+      "https://brooksbrothers.com/american-made-oxford-cloth-button-down-dress-shirt/ME04455.html"
+     ]
+    ]
+   ],
+   [
+    "Dress shoes",
+    "More money buys a stitched sole a cobbler can replace, then better leather.",
+    [
+     [
+      "Loake 1880",
+      "welted, made in England",
+      "Around £320",
+      "https://www.loake.com/product/aldwych-black/"
+     ],
+     [
+      "Allen Edmonds Park Avenue",
+      "welted in Wisconsin",
+      "Around $450, and near $350 in its April sale",
+      "https://dappered.com/2026/04/allen-edmonds-anniversary-sale-2026-top-10-picks/"
+     ]
+    ]
+   ],
+   [
+    "A fine knit",
+    "More money buys panels knitted to shape, and finer wool.",
+    [
+     [
+      "John Smedley merino",
+      "fine gauge, made in England",
+      "Around $310",
+      "https://www.harrods.com/en-us/p/000000000005426319"
+     ]
+    ]
+   ]
+  ],
+  "end": [
+   [
+    "Start with what you wear most.",
+    "A good pair of shoes or a jacket you wear every week earns its price sooner than a suit you wear twice a year."
+   ],
+   [
+    "Keep some back for the tailor.",
+    "Sleeves, waist, and hems are simple jobs, and they matter more than the next step up in cloth."
+   ],
+   [
+    "Wait for the sale.",
+    "Some of these get marked down through the year."
+   ]
+  ]
+ }
 };
 // Videos, listed here once they exist: page name -> [{t:title, u:https link, m:minutes, ai:true if AI made pictures in it, by:who paid, if anyone}]
 const VIDEOS={};
